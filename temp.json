@@ -1,0 +1,16 @@
+{
+    "@context": "https://schema.org/extensions",
+    "@type": "MessageCard",
+    "themeColor": "0072C6",
+    "title": "ArcGIS Server Appears To Be Down On WEBGISM",
+    "text": "",
+    "potentialAction": [
+        {
+            "@type": "OpenUri",
+            "name": "Test ArcGIS Server URL",
+            "targets": [
+                {"os": "default", "uri": "https://gis.mono.ca.gov/webgis/rest?f=json"}
+            ]
+        }
+    ]
+}
